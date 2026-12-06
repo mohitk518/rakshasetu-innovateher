@@ -1251,7 +1251,7 @@ screen('me', 'Me', async el => {
       ${row('#/control', 'chart', 'Control room', 'What responders see: live SOS and reports')}
       ${row('#/business', 'shield', 'For hostels, colleges and companies', 'Plans and free pilot')}
     </div>
-    <p class="fine" style="margin-top:18px">RakshaSetu by Team Sant. Built on Gemini and Google Cloud. In an emergency always call 112.</p>`;
+    <p class="fine" style="margin-top:18px">RakshaSetu by Mohit Katara. Built on Gemini and Firebase. In an emergency always call 112.</p>`;
   $('#mn').onchange = e => { S.name = e.target.value.trim(); local.set('name', S.name); toast('Saved.'); };
   $('#mp').onchange = e => { S.phone = e.target.value.trim(); local.set('phone', S.phone); toast('Saved.'); };
 }, 'me');

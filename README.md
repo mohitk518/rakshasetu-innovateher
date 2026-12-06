@@ -1,12 +1,12 @@
 # RakshaSetu – safety network for women and students
 
 **Live app:** https://rakshasetu-sant-web.web.app  
-**Demo video (2 min 17 s):** https://drive.google.com/file/d/10NNHJm6x56YIiqX69HHeMCqfUl-OJ_az/view  
+**Demo video:** https://www.youtube.com/watch?v=JkA6deT6k1g  
 **Track:** InnovateHER 2026 – Safety & Accessibility  
 **Built by:** Mohit Katara
 
 ## The problem
-A normal phone SOS reaches family, who may be hundreds of kilometres away. For a girl in a hostel, PG or college, the people who can actually reach her in two minutes are the warden and campus security, and today they are not in the loop.
+In 2022, India registered 4,45,256 cases of crimes against women, about 51 every hour (NCRB, *Crime in India 2022*). A normal phone SOS reaches family, who may be hundreds of kilometres away. For a girl in a hostel, PG or college, the people who can actually reach her in two minutes are the warden and campus security, and today they are not in the loop.
 
 ## What RakshaSetu does
 - **Hold-to-SOS** (also voice SOS like "bachao", shake to SOS, silent SOS): sends live location, starts a tracking link for family, one tap to call 112.
