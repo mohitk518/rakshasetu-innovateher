@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="description" content="RakshaSetu: SOS, live location sharing and AI safety help for every citizen.">
+  <title>RakshaSetu</title>
+  <link rel="preload" href="/fonts/manrope-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icon.svg">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="top" id="top">
+    <button class="icon-btn back" id="backBtn" aria-label="Back" hidden></button>
+    <div class="top-title">
+      <h1 id="title">RakshaSetu</h1>
+      <button class="where" id="where" aria-label="Refresh my location">Finding your location…</button>
+    </div>
+    <a class="dial-112" href="tel:112" aria-label="Call 112">112</a>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabs" aria-label="Main">
+    <a href="#/" data-tab="home"><span data-icon="home"></span>Home</a>
+    <a href="#/map" data-tab="map"><span data-icon="map"></span>Map</a>
+    <a href="#/report" data-tab="report"><span data-icon="plus"></span>Report</a>
+    <a href="#/assistant" data-tab="assistant"><span data-icon="chat"></span>Ask</a>
+    <a href="#/me" data-tab="me"><span data-icon="user"></span>Me</a>
+  </nav>
+
+  <!-- SOS sent -->
+  <div class="sheet-wrap" id="sosSheet" hidden>
+    <section class="sheet sos-sheet" role="dialog" aria-modal="true" aria-labelledby="sosTitle">
+      <h2 id="sosTitle">SOS sent</h2>
+      <p id="sosText">Your alert is saved with your location.</p>
+      <p class="fine" style="margin:-6px 0 8px">What kind of emergency? This helps responders.</p>
+      <div class="chips" id="sosType" style="margin-bottom:14px">
+        <button class="chip" data-t="violence">Violence or threat</button><button class="chip" data-t="harassment">Harassment</button>
+        <button class="chip" data-t="medical">Medical</button><button class="chip" data-t="fire">Fire</button>
+        <button class="chip" data-t="accident">Accident</button>
+      </div>
+      <a class="btn btn-red btn-big" href="tel:112">Call 112 now</a>
+      <div class="row2">
+        <a class="btn btn-line" id="sosWa" target="_blank" rel="noopener">WhatsApp contacts</a>
+        <a class="btn btn-line" id="sosSms">SMS contacts</a>
+      </div>
+      <p class="fine" id="sosTrack"></p>
+      <button class="btn btn-quiet" id="sosClose">I'm safe now</button>
+    </section>
+  </div>
+
+  <!-- Countdown before an automatic SOS (shake, timer) -->
+  <div class="sheet-wrap" id="countSheet" hidden>
+    <section class="sheet count-sheet" role="alertdialog" aria-modal="true" aria-labelledby="countTitle">
+      <h2 id="countTitle">Sending SOS</h2>
+      <p class="count-num" id="countNum">10</p>
+      <p id="countWhy"></p>
+      <button class="btn btn-ink btn-big" id="countCancel">I'm safe, cancel</button>
+    </section>
+  </div>
+
+  <!-- Fake incoming call -->
+  <div class="fakecall" id="fakeCall" hidden>
+    <div class="fc-top">
+      <p class="fc-label" id="fcLabel">Incoming call</p>
+      <p class="fc-name" id="fcName">Maa</p>
+      <p class="fc-sub" id="fcSub">mobile</p>
+    </div>
+    <div class="fc-actions" id="fcRinging">
+      <button class="fc-btn fc-decline" id="fcDecline" aria-label="Decline"><span data-icon="phone"></span></button>
+      <button class="fc-btn fc-accept" id="fcAccept" aria-label="Accept"><span data-icon="phone"></span></button>
+    </div>
+    <div class="fc-actions" id="fcInCall" hidden>
+      <button class="fc-btn fc-decline" id="fcEnd" aria-label="End call"><span data-icon="phone"></span></button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script>window.RS_STATIC = true;</script>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

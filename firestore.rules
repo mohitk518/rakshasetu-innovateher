@@ -1,0 +1,12 @@
+rules_version = '2';
+// RakshaSetu demo rules: anyone can read and add safety data; nobody can delete it.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /{col}/{id} {
+      allow read: if col in ['reports','alerts','tracks','posts','ratings','cctv','orgs'];
+      allow create, update: if col in ['reports','alerts','tracks','posts','ratings','cctv','orgs']
+        && request.resource.size() < 60;
+      allow delete: if false;
+    }
+  }
+}
