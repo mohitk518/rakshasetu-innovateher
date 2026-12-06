@@ -3,7 +3,7 @@
 **Live app:** https://rakshasetu-sant-web.web.app  
 **Demo video (2 min 17 s):** https://drive.google.com/file/d/10NNHJm6x56YIiqX69HHeMCqfUl-OJ_az/view  
 **Track:** InnovateHER 2026 – Safety & Accessibility  
-**Team Sant:** Mohit Katara, Divyansh Mathure, Himani Gour
+**Built by:** Mohit Katara
 
 ## The problem
 A normal phone SOS reaches family, who may be hundreds of kilometres away. For a girl in a hostel, PG or college, the people who can actually reach her in two minutes are the warden and campus security, and today they are not in the loop.
